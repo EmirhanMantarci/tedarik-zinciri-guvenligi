@@ -1,0 +1,24 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "ornek-proje",
+      "version": "1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "cJSON",
+      "version": "1.7.10",
+      "purl": "pkg:github/DaveGamble/cJSON@v1.7.10",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "externalReferences": [
+        { "type": "vcs", "url": "https://github.com/DaveGamble/cJSON" }
+      ]
+    }
+  ]
+}
