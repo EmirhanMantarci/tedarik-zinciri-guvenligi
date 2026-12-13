@@ -26,3 +26,30 @@ bilinen güvenlik açıkları incelenmiştir.
 ## Kısa sonuç
 cJSON 1.7.10 sürümünde 5 bilinen açık bulundu, 3'ü kritik (CVSS 9.8).
 Çözüm: en az 1.7.19 sürümüne yükseltmek.
+
+
+
+## Yazdığım kod (main.c):
+
+```
+
+#include <stdio.h>     // printf kütüphanesi
+#include "cJSON.h"     // json dosyalarını okuyan kütüphane
+
+int main() {
+
+    const char *metin = "{\"ad\":\"Emirhan\",\"yas\":19}"; // bilgi içeren bir yazı
+
+    cJSON *json = cJSON_Parse(metin); // yazıyı kütüphaneye gönderdik
+
+    cJSON *ad = cJSON_GetObjectItem(json, "ad"); // ad bilgisini çektik
+
+    printf("Ad: %s\n", ad->valuestring);
+
+    cJSON_Delete(json); // hafızayı temizledik
+
+    return 0;
+}
+
+
+Bu kod, hazır cJSON kütüphanesini kullanarak bir JSON metninden ad bilgisini okur ve ekrana yazar.
